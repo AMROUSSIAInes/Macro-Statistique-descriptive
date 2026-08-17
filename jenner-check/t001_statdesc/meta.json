@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_statdesc",
+  "source_file": "Macro Statistiques Descriptives.sas",
+  "source_blob_sha": "6ee816d63fa884a71d6084db6d4e23f162c522e6",
+  "source_commit": "08fa240d4059f7d5d1a70a918e594cc0334e6441",
+  "notes": "The %statdesc macro (copied unmodified) computes a one-row-per-variable descriptive summary: PROC FREQ for categorical/binary variables, PROC MEANS for continuous ones. The repo ships only the macro definition with no caller, so this bundle adds a small mock 20-row patient cohort (id/sexe/groupe/age/age_diag) and calls the macro three times to exercise all three branches (categorical groupe, binary sexe_f, continuous age)."
+}

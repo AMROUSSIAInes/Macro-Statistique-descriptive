@@ -1,0 +1,174 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA statdesc
+
+
+NOTE: Wrote statdesc (1 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+'SYNTAXE : %statdesc(table, variable, quali,bin , n , condition)'
+NOTE: DATA patients
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote patients (20 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA table
+
+
+NOTE: Read 20 rows from patients.
+NOTE: Wrote table (20 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+CALCUL DES EFFECTIFS DANS UN SOUS ECHANTILLON AVEC LA CONDITION : 1=1
+NOTE: PROC FREQ
+NOTE: Output dataset freq has 2 observations and 3 variables.
+NOTE: PROC FREQ statement used.
+NOTE: DATA missfreq
+
+
+NOTE: Read 2 rows from freq.
+NOTE: Wrote missfreq (1 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA freq
+
+
+NOTE: Read 2 rows from freq.
+NOTE: Wrote freq (2 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA freq
+
+NOTE: MERGE statement used without BY variables. Performing positional merge (row 1 with row 1, etc.).
+NOTE: Numeric values have been converted to character values at the places given by: (Line):(Column).
+
+NOTE: Read 2 rows from freq.
+NOTE: Read 1 rows from missfreq.
+NOTE: Wrote freq (2 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA statdesc
+
+
+NOTE: Read 1 rows from statdesc.
+NOTE: Read 2 rows from freq.
+NOTE: Wrote statdesc (3 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC DATASETS library=WORK
+
+NOTE: Deleting TABLE (memtype=DATA).
+WARNING: File MEAN.DATA does not exist.
+NOTE: Deleting FREQ (memtype=DATA).
+NOTE: Deleting MISSFREQ (memtype=DATA).
+NOTE: 3 dataset(s) deleted.
+NOTE: DATA patients
+
+
+NOTE: Read 20 rows from patients.
+NOTE: Wrote patients (20 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA table
+
+
+NOTE: Read 20 rows from patients.
+NOTE: Wrote table (20 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+CALCUL DES EFFECTIFS DANS UN SOUS ECHANTILLON AVEC LA CONDITION : 1=1
+NOTE: PROC FREQ
+NOTE: Output dataset freq has 2 observations and 3 variables.
+NOTE: PROC FREQ statement used.
+NOTE: DATA missfreq
+
+
+NOTE: Read 2 rows from freq.
+NOTE: Wrote missfreq (1 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA freq
+
+
+NOTE: Read 2 rows from freq.
+NOTE: Wrote freq (1 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA freq
+
+NOTE: MERGE statement used without BY variables. Performing positional merge (row 1 with row 1, etc.).
+
+NOTE: Read 1 rows from freq.
+NOTE: Read 1 rows from missfreq.
+NOTE: Wrote freq (1 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA statdesc
+
+
+NOTE: Read 3 rows from statdesc.
+NOTE: Read 1 rows from freq.
+NOTE: Wrote statdesc (4 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC DATASETS library=WORK
+
+NOTE: Deleting TABLE (memtype=DATA).
+WARNING: File MEAN.DATA does not exist.
+NOTE: Deleting FREQ (memtype=DATA).
+NOTE: Deleting MISSFREQ (memtype=DATA).
+NOTE: 3 dataset(s) deleted.
+NOTE: DATA table
+
+
+NOTE: Read 20 rows from patients.
+NOTE: Wrote table (20 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+CALCUL DES EFFECTIFS DANS UN SOUS ECHANTILLON AVEC LA CONDITION : 1=1
+NOTE: PROC MEANS
+NOTE: Output dataset mean has 1 observations and 11 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA mean
+
+
+NOTE: Read 1 rows from mean.
+NOTE: Wrote mean (1 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA statdesc
+
+
+NOTE: Read 4 rows from statdesc.
+NOTE: Read 1 rows from mean.
+NOTE: Wrote statdesc (5 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC DATASETS library=WORK
+
+NOTE: Deleting TABLE (memtype=DATA).
+NOTE: Deleting MEAN (memtype=DATA).
+WARNING: File FREQ.DATA does not exist.
+WARNING: File MISSFREQ.DATA does not exist.
+NOTE: 2 dataset(s) deleted.
+NOTE: PROC PRINT data=statdesc
+
+NOTE: PROC PRINT completed: 5 observations printed, 6 variables
