@@ -1,0 +1,26 @@
+{
+  "_captured_at": "2026-08-17T07:45:33Z",
+  "_captured_run_id": "r_c59faedd93b444b2baee9b8e0d14d15b",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: PROC FREQ statement used.",
+    "NOTE: PROC MEANS statement used.",
+    "NOTE: PROC PRINT completed: 5 observations printed, 6 variables",
+    "NOTE: Wrote statdesc (5 rows, 6 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [
+      "File MEAN.DATA does not exist."
+    ],
+    "runtime_warnings": [
+      "File MEAN.DATA does not exist.",
+      "File FREQ.DATA does not exist.",
+      "File MISSFREQ.DATA does not exist."
+    ]
+  }
+}
